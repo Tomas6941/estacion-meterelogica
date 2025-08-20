@@ -1,0 +1,22 @@
+{% extends "navbar.html" %}
+{% block title %}Pronóstico Semanal{% endblock %}
+{% block head %}
+    <meta charset="UTF-8">
+    <title>Pronóstico Semanal</title>
+    <link rel="stylesheet" href="static/index.css">
+{% endblock %}
+
+{% block body %}
+<div class="center-wrapper">
+    <div class="weather-card">
+        <h1 class="weather-title">Pronóstico Semanal</h1>
+        <div class="bottom">
+            <div class="day"><span>☁️</span><p>Lun<br>20° 14°</p></div>
+            <div class="day"><span>❄️</span><p>Mar<br>2° -5°</p></div>
+            <div class="day"><span>⛈️</span><p>Mié<br>15° 14°</p></div>
+            <div class="day"><span>🌤️</span><p>Jue<br>18° 17°</p></div>
+            <div class="day"><span>☀️</span><p>Vie<br>25° 10°</p></div>
+        </div>
+    </div>
+</div>
+{% endblock %}

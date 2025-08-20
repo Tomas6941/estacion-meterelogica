@@ -1,0 +1,25 @@
+{% extends "navbar.html" %}
+{% block title %}Estación Meteorológica{% endblock %}
+{% block head %}
+    <meta charset="UTF-8">
+    <title>Estación Meteorológica</title>
+    <link rel="stylesheet" href="static/index.css">
+    <meta http-equiv="refresh" content="1">
+{% endblock %}
+
+{% block body %}
+<div class="center-wrapper">
+    <div class="weather-card">
+        <h1 class="weather-title">Temperatura Actual</h1>
+        <div class="top">
+            <h2>Córdoba Arg.</h2>
+            <p class="now">Ahora</p>
+            <div class="weather-icon">🌦️</div>
+            <div class="temperature">
+                {{ dato.temperatura }}°<span class="min">/17°</span>
+            </div>
+            <p class="condition">Humedad: {{ dato.humedad }}%</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
